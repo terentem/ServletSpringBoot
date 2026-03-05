@@ -1,0 +1,141 @@
+[
+  {
+    "type": "dog",
+    "breed": "peackme",
+    "gender": "male",
+    "chipCode": "no",
+    "name": "Jo",
+    "color": "brown",
+    "favoriteMeal": "pumpkin",
+    "temperament": "Protective",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "18.11.2025",
+    "vaccine": [
+      {
+        "type": "A",
+        "date": "21.12.2005"
+      },
+      {
+        "type": "B",
+        "date": "15.10.2005"
+      }
+    ]
+  },
+  {
+    "type": "cat",
+    "breed": "sphynx",
+    "gender": "female",
+    "chipCode": "804635473625341",
+    "name": "Aisha",
+    "color": "whire and grey",
+    "temperament": "playful",
+    "favoriteMeal": "chicken Breast",
+    "passportId": "IF-7985",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "18.11.2025",
+    "vaccine": [
+      {
+        "type": "C",
+        "date": "21.12.2005"
+      },
+      {
+        "type": "A",
+        "date": "15.10.2005"
+      }
+    ]
+  },
+  {
+    "type": "cat",
+    "breed": "pixie bob",
+    "gender": "male",
+    "chipCode": "804958600984573",
+    "name": "Ra",
+    "color": "white and gold",
+    "temperament": "lazy",
+    "favoriteMeal": "salmon",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "18.11.2025",
+    "vaccine": [
+      {
+        "type": "K",
+        "date": "21.10.2005"
+      },
+      {
+        "type": "A",
+        "date": "10.09.2005"
+      }
+    ]
+  },
+  {
+    "type": "cat",
+    "breed": "general",
+    "gender": "female",
+    "chipCode": "no",
+    "name": "Nina",
+    "color": "mixed white and grey and gold",
+    "temperament": "independent",
+    "favoriteMeal": "tuna",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "18.11.2025"
+  },
+  {
+    "type": "dog",
+    "breed": "general",
+    "gender": "male",
+    "chipCode": "no",
+    "name": "Arthur",
+    "color": "grey",
+    "temperament": "protective",
+    "favoriteMeal": "cheddar",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "18.11.2025"
+  },
+  {
+    "type": "dog",
+    "breed": "general",
+    "gender": "male",
+    "chipCode": "no",
+    "name": "Grey",
+    "color": "grey",
+    "temperament": "curious",
+    "favoriteMeal": "Peanut Butter",
+    "responsiblePerson": "Regina Rorge",
+    "registrationDate": "19.11.2025"
+  },
+  {
+    "type": "cat",
+    "breed": "home",
+    "gender": "male",
+    "chipCode": "804335423456782",
+    "name": "Shon",
+    "color": "Red",
+    "temperament": "curious",
+    "favoriteMeal": "turkey",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "19.11.2025"
+  },
+  {
+    "type": "dog",
+    "breed": "galgo",
+    "gender": "female",
+    "chipCode": "804736451003872",
+    "name": "Kali",
+    "color": "silver",
+    "temperament": "stubborn",
+    "favoriteMeal": "chicken Thighs",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "20.11.2025"
+  },
+  {
+    "type": "dog",
+    "breed": "unknown",
+    "gender": "female",
+    "chipCode": "no",
+    "name": "Zita",
+    "color": "gold",
+    "temperament": "social",
+    "favoriteMeal": "beef Liver",
+    "responsiblePerson": "Regina Gorge",
+    "registrationDate": "20.11.2025"
+  }
+]
